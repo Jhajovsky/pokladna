@@ -1,0 +1,17 @@
+data/
+__pycache__/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.zip
+.library-transfer*/
+.validation/
+.impeccable/
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+*.db
+*.sqlite
+*.log
