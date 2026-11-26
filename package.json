@@ -1,0 +1,8 @@
+{
+  "name": "kbm-pokladna-local",
+  "private": true,
+  "version": "0.2.0",
+  "scripts": {
+    "dev": "python preview.py"
+  }
+}

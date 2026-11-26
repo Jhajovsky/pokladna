@@ -1,0 +1,51 @@
+.page-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+.cashbook-switcher { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(180px, 1fr); gap: 16px 22px; padding: 20px 0 26px; margin-bottom: 22px; border-block: 1px solid var(--line); }
+.cashbook-switcher label { min-width: 0; font-size: .8125rem; }
+.cashbook-switcher p { grid-column: 1 / -1; margin: 0; font-size: .8125rem; color: var(--muted); overflow-wrap: anywhere; }
+.cashbook-switcher select { text-overflow: ellipsis; }
+.admin-panel { padding: 26px; background: white; border: 1px solid var(--line); border-radius: var(--radius); }
+.admin-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+.admin-heading h2 { margin: 0 0 10px; }
+.admin-heading p { max-width: 65ch; font-size: .875rem; line-height: 1.6; color: var(--muted); margin: 0; }
+.admin-heading button { flex-shrink: 0; }
+.admin-section { margin-top: 32px; padding-top: 26px; border-top: 1px solid var(--line); }
+.admin-section h3 { margin: 0 0 16px; font-size: 1.0625rem; }
+.admin-section .field-help { line-height: 1.6; color: var(--muted); font-size: .8125rem; margin: 12px 0 20px; }
+.admin-inline { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px; margin-top: 22px; }
+.admin-inline label { flex: 1 1 200px; min-width: 0; font-size: .8125rem; }
+.admin-inline button { flex: 0 0 auto; }
+.company-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; border-bottom: 1px solid var(--line); padding: 15px 0; font-size: .875rem; overflow-wrap: anywhere; }
+.company-row span { color: var(--muted); line-height: 1.5; }
+.user-access-row { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(200px, 1.4fr); gap: 18px 24px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.user-access-row > div { min-width: 0; overflow-wrap: anywhere; }
+.user-access-row small { display: block; color: var(--muted); font-size: .75rem; line-height: 1.5; margin-top: 7px; }
+.user-access-row button { grid-column: 2; justify-self: start; max-width: 100%; overflow-wrap: anywhere; }
+.company-checks { border: 0; padding: 0; margin: 0; min-width: 0; }
+.company-checks legend { font-size: .8125rem; font-weight: 600; margin-bottom: 12px; }
+.company-checks .check-label { align-items: center; min-height: 44px; font-size: .8125rem; overflow-wrap: anywhere; }
+.company-checks input { accent-color: var(--navy); }
+.admin-user-form { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.admin-user-form > label { font-size: .8125rem; min-width: 0; }
+.admin-user-form small { color: var(--muted); font-weight: 400; }
+.admin-user-form .full { grid-column: 1 / -1; }
+.admin-user-form > button { justify-self: start; }
+.admin-status { color: var(--green); font-size: .875rem; line-height: 1.5; }
+.admin-status:empty { display: none; }
+@media (max-width: 960px) {
+  .page-title { flex-wrap: wrap; gap: 16px; }
+  .page-actions { justify-content: flex-start; }
+  .admin-heading { flex-wrap: wrap; }
+  .admin-heading button { flex-shrink: 1; }
+}
+@media (max-width: 700px) {
+  .cashbook-switcher { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 20px 0; }
+  .admin-panel { padding: 22px 18px; }
+  .admin-heading { gap: 16px; }
+  .admin-heading h2 { font-size: 1.3rem; }
+  .admin-inline { align-items: stretch; flex-direction: column; }
+  .admin-inline label { flex: auto; }
+  .admin-inline button { align-self: flex-start; }
+  .user-access-row, .admin-user-form { grid-template-columns: minmax(0, 1fr); }
+  .user-access-row button { grid-column: 1; }
+  .company-row { flex-direction: column; }
+}
